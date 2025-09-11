@@ -1,0 +1,93 @@
+body {
+    font-family: "Montserrat", sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.main-title {
+    padding-top: 15px;
+    padding-bottom: 20px;
+}
+
+.main-timer {
+    text-align: center;
+}
+
+#datetime-picker {
+    padding-left: 16px;
+    font-weight: 400;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    width: 272px;
+    height: 40px;
+    margin-right: 8px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+#datetime-picker:hover {
+    border-color: #2e2f42;
+}
+
+#datetime-picker:focus {
+    border-color: #4e75ff;
+}
+
+button[data-start] {
+    width: 75px;
+    height: 40px;
+    padding: 8px 16px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    background-color: #4e75ff;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button[data-start]:disabled {
+    background-color: #cfcfcf;
+    ;
+    cursor: not-allowed;
+}
+
+button[data-start]:not(:disabled):hover {
+    background-color: #6c8cff;
+}
+
+.timer {
+    margin-top: 40px;
+    display: flex;
+    gap: 20px;
+}
+
+.field {
+    background: #fff;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 80px;
+}
+
+.value {
+    font-weight: 400;
+    font-size: 40px;
+    line-height: 1.2;
+    letter-spacing: 0.04em;
+    color: #2e2f42;
+    display: block;
+}
+
+.label {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #2e2f42;
+}
